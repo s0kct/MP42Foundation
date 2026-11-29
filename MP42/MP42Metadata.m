@@ -262,6 +262,10 @@
         MP42MetadataKeyStore18ProductID,
         MP42MetadataKeyStore18ContentURL,
 
+        // Tokyo-Hot Extended Metadata
+        MP42MetadataKeyTokyoHotProductID,
+        MP42MetadataKeyTokyoHotContentURL,
+
         // U-NEXT Extended Metadata
         MP42MetadataKeyUNEXTMovieID,
         MP42MetadataKeyUNEXTShowID,
@@ -511,6 +515,10 @@
         MP42MetadataKeyStore18ContentID,
         MP42MetadataKeyStore18ProductID,
         MP42MetadataKeyStore18ContentURL,
+
+        // Tokyo-Hot Extended Metadata
+        MP42MetadataKeyTokyoHotProductID,
+        MP42MetadataKeyTokyoHotContentURL,
 
         // U-NEXT Extended Metadata
         MP42MetadataKeyUNEXTMovieID,
@@ -1254,6 +1262,10 @@
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyStore18ContentID name:"Store18ContentID"];
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyStore18ProductID name:"Store18ProductID"];
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyStore18ContentURL name:"Store18ContentURL"];
+
+    // Tokyo-Hot Extended Metadata READ
+    [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyTokyoHotProductID name:"TokyoHotProductID"];
+    [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyTokyoHotContentURL name:"TokyoHotContentURL"];
 
     // Wavve Extended Metadata READ
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyWavveMovieID name:"WavveMovieID"];
@@ -2231,6 +2243,10 @@
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyStore18ContentID name:"Store18ContentID"];
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyStore18ProductID name:"Store18ProductID"];
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyStore18ContentURL name:"Store18ContentURL"];
+
+    // Tokyo-Hot Extended Metadata WRITE
+    [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyTokyoHotProductID name:"TokyoHotProductID"];
+    [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyTokyoHotContentURL name:"TokyoHotContentURL"];
     
     // Wavve Extended Metadata WRITE
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyWavveMovieID name:"WavveMovieID"];
