@@ -246,6 +246,10 @@ extern NSString *const MP42MetadataKeyStore18ContentURL;
 // Tokyo-Hot Extended Metadata keys
 extern NSString *const MP42MetadataKeyTokyoHotProductID;
 extern NSString *const MP42MetadataKeyTokyoHotContentURL;
+
+// HEYZO Extended Metadata keys
+extern NSString *const MP42MetadataKeyHeyzoProductID;
+extern NSString *const MP42MetadataKeyHeyzoContentURL;
 extern NSString *const MP42MetadataKeyTMDbContentURL;
 extern NSString *const MP42MetadataKeyTMDbShowID;
 

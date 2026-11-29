@@ -366,6 +366,9 @@ NSString *localizedMetadataKeyName(NSString *key)
             // Tokyo-Hot Extended Metadata
             MP42MetadataKeyTokyoHotProductID: NSLocalizedStringFromTableInBundle(@"Tokyo-Hot Product ID", @"Localizable", bundle, nil),
             MP42MetadataKeyTokyoHotContentURL: NSLocalizedStringFromTableInBundle(@"Tokyo-Hot Content URL", @"Localizable", bundle, nil),
+            // HEYZO Extended Metadata
+            MP42MetadataKeyHeyzoProductID: NSLocalizedStringFromTableInBundle(@"HEYZO Product ID", @"Localizable", bundle, nil),
+            MP42MetadataKeyHeyzoContentURL: NSLocalizedStringFromTableInBundle(@"HEYZO Content URL", @"Localizable", bundle, nil),
             MP42MetadataKeyTMDbContentURL: NSLocalizedStringFromTableInBundle(@"TMDb Content URL", @"Localizable", bundle, nil),
             MP42MetadataKeyTMDbShowID: NSLocalizedStringFromTableInBundle(@"TMDb Show ID", @"Localizable", bundle, nil),
 
@@ -942,6 +945,10 @@ NSString *const MP42MetadataKeyStore18ContentURL = @"Store18 Content URL";
 // Tokyo-Hot Extended Metadata
 NSString *const MP42MetadataKeyTokyoHotProductID = @"Tokyo-Hot Product ID";
 NSString *const MP42MetadataKeyTokyoHotContentURL = @"Tokyo-Hot Content URL";
+
+// HEYZO Extended Metadata
+NSString *const MP42MetadataKeyHeyzoProductID = @"HEYZO Product ID";
+NSString *const MP42MetadataKeyHeyzoContentURL = @"HEYZO Content URL";
 
 // TMDb Extended Metadata
 NSString *const MP42MetadataKeyTMDbContentURL = @"TMDb Content URL";
