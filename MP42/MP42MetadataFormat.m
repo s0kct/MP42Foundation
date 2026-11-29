@@ -358,6 +358,11 @@ NSString *localizedMetadataKeyName(NSString *key)
             MP42MetadataKeyDUGAContentID: NSLocalizedStringFromTableInBundle(@"DUGA Content ID", @"Localizable", bundle, nil),
             MP42MetadataKeyDUGAProductID: NSLocalizedStringFromTableInBundle(@"DUGA Product ID", @"Localizable", bundle, nil),
             MP42MetadataKeyDUGAContentURL: NSLocalizedStringFromTableInBundle(@"DUGA Content URL", @"Localizable", bundle, nil),
+
+            // Store18 Extended Metadata
+            MP42MetadataKeyStore18ContentID: NSLocalizedStringFromTableInBundle(@"Store18 Content ID", @"Localizable", bundle, nil),
+            MP42MetadataKeyStore18ProductID: NSLocalizedStringFromTableInBundle(@"Store18 Product ID", @"Localizable", bundle, nil),
+            MP42MetadataKeyStore18ContentURL: NSLocalizedStringFromTableInBundle(@"Store18 Content URL", @"Localizable", bundle, nil),
             MP42MetadataKeyTMDbContentURL: NSLocalizedStringFromTableInBundle(@"TMDb Content URL", @"Localizable", bundle, nil),
             MP42MetadataKeyTMDbShowID: NSLocalizedStringFromTableInBundle(@"TMDb Show ID", @"Localizable", bundle, nil),
 
@@ -925,6 +930,11 @@ NSString *const MP42MetadataKeyJapanDVDContentURL = @"Japan DVD Content URL";
 NSString *const MP42MetadataKeyDUGAContentID = @"DUGA Content ID";
 NSString *const MP42MetadataKeyDUGAProductID = @"DUGA Product ID";
 NSString *const MP42MetadataKeyDUGAContentURL = @"DUGA Content URL";
+
+// Store18 Extended Metadata
+NSString *const MP42MetadataKeyStore18ContentID = @"Store18 Content ID";
+NSString *const MP42MetadataKeyStore18ProductID = @"Store18 Product ID";
+NSString *const MP42MetadataKeyStore18ContentURL = @"Store18 Content URL";
 
 // TMDb Extended Metadata
 NSString *const MP42MetadataKeyTMDbContentURL = @"TMDb Content URL";

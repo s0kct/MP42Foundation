@@ -257,6 +257,11 @@
         MP42MetadataKeyDUGAProductID,
         MP42MetadataKeyDUGAContentURL,
 
+        // Store18 Extended Metadata
+        MP42MetadataKeyStore18ContentID,
+        MP42MetadataKeyStore18ProductID,
+        MP42MetadataKeyStore18ContentURL,
+
         // U-NEXT Extended Metadata
         MP42MetadataKeyUNEXTMovieID,
         MP42MetadataKeyUNEXTShowID,
@@ -501,6 +506,11 @@
         MP42MetadataKeyDUGAContentID,
         MP42MetadataKeyDUGAProductID,
         MP42MetadataKeyDUGAContentURL,
+
+        // Store18 Extended Metadata
+        MP42MetadataKeyStore18ContentID,
+        MP42MetadataKeyStore18ProductID,
+        MP42MetadataKeyStore18ContentURL,
 
         // U-NEXT Extended Metadata
         MP42MetadataKeyUNEXTMovieID,
@@ -1239,6 +1249,11 @@
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyDUGAContentID name:"DUGAContentID"];
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyDUGAProductID name:"DUGAProductID"];
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyDUGAContentURL name:"DUGAContentURL"];
+
+    // Store18 Extended Metadata READ
+    [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyStore18ContentID name:"Store18ContentID"];
+    [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyStore18ProductID name:"Store18ProductID"];
+    [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyStore18ContentURL name:"Store18ContentURL"];
 
     // Wavve Extended Metadata READ
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyWavveMovieID name:"WavveMovieID"];
@@ -2211,6 +2226,11 @@
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyDUGAContentID name:"DUGAContentID"];
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyDUGAProductID name:"DUGAProductID"];
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyDUGAContentURL name:"DUGAContentURL"];
+
+    // Store18 Extended Metadata WRITE
+    [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyStore18ContentID name:"Store18ContentID"];
+    [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyStore18ProductID name:"Store18ProductID"];
+    [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyStore18ContentURL name:"Store18ContentURL"];
     
     // Wavve Extended Metadata WRITE
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyWavveMovieID name:"WavveMovieID"];

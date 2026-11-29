@@ -237,6 +237,11 @@ extern NSString *const MP42MetadataKeyJapanDVDContentURL;
 extern NSString *const MP42MetadataKeyDUGAContentID;
 extern NSString *const MP42MetadataKeyDUGAProductID;
 extern NSString *const MP42MetadataKeyDUGAContentURL;
+
+// Store18 Extended Metadata keys
+extern NSString *const MP42MetadataKeyStore18ContentID;
+extern NSString *const MP42MetadataKeyStore18ProductID;
+extern NSString *const MP42MetadataKeyStore18ContentURL;
 extern NSString *const MP42MetadataKeyTMDbContentURL;
 extern NSString *const MP42MetadataKeyTMDbShowID;
 
