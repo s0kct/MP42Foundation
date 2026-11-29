@@ -369,6 +369,9 @@ NSString *localizedMetadataKeyName(NSString *key)
             // HEYZO Extended Metadata
             MP42MetadataKeyHeyzoProductID: NSLocalizedStringFromTableInBundle(@"HEYZO Product ID", @"Localizable", bundle, nil),
             MP42MetadataKeyHeyzoContentURL: NSLocalizedStringFromTableInBundle(@"HEYZO Content URL", @"Localizable", bundle, nil),
+            // FC2 PPV Extended Metadata
+            MP42MetadataKeyFC2PPVProductID: NSLocalizedStringFromTableInBundle(@"FC2 PPV Product ID", @"Localizable", bundle, nil),
+            MP42MetadataKeyFC2PPVContentURL: NSLocalizedStringFromTableInBundle(@"FC2 PPV Content URL", @"Localizable", bundle, nil),
             MP42MetadataKeyTMDbContentURL: NSLocalizedStringFromTableInBundle(@"TMDb Content URL", @"Localizable", bundle, nil),
             MP42MetadataKeyTMDbShowID: NSLocalizedStringFromTableInBundle(@"TMDb Show ID", @"Localizable", bundle, nil),
 
@@ -949,6 +952,10 @@ NSString *const MP42MetadataKeyTokyoHotContentURL = @"Tokyo-Hot Content URL";
 // HEYZO Extended Metadata
 NSString *const MP42MetadataKeyHeyzoProductID = @"HEYZO Product ID";
 NSString *const MP42MetadataKeyHeyzoContentURL = @"HEYZO Content URL";
+
+// FC2 PPV Extended Metadata
+NSString *const MP42MetadataKeyFC2PPVProductID = @"FC2 PPV Product ID";
+NSString *const MP42MetadataKeyFC2PPVContentURL = @"FC2 PPV Content URL";
 
 // TMDb Extended Metadata
 NSString *const MP42MetadataKeyTMDbContentURL = @"TMDb Content URL";

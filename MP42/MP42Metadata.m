@@ -270,6 +270,10 @@
         MP42MetadataKeyHeyzoProductID,
         MP42MetadataKeyHeyzoContentURL,
 
+        // FC2 PPV Extended Metadata
+        MP42MetadataKeyFC2PPVProductID,
+        MP42MetadataKeyFC2PPVContentURL,
+
         // U-NEXT Extended Metadata
         MP42MetadataKeyUNEXTMovieID,
         MP42MetadataKeyUNEXTShowID,
@@ -527,6 +531,10 @@
         // HEYZO Extended Metadata
         MP42MetadataKeyHeyzoProductID,
         MP42MetadataKeyHeyzoContentURL,
+
+        // FC2 PPV Extended Metadata
+        MP42MetadataKeyFC2PPVProductID,
+        MP42MetadataKeyFC2PPVContentURL,
 
         // U-NEXT Extended Metadata
         MP42MetadataKeyUNEXTMovieID,
@@ -1278,6 +1286,10 @@
     // HEYZO Extended Metadata READ
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyHeyzoProductID name:"HeyzoProductID"];
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyHeyzoContentURL name:"HeyzoContentURL"];
+
+    // FC2 PPV Extended Metadata READ
+    [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyFC2PPVProductID name:"FC2PPVProductID"];
+    [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyFC2PPVContentURL name:"FC2PPVContentURL"];
 
     // Wavve Extended Metadata READ
     [self readABMetadataFromFileHandle:sourceHandle metadataKey:MP42MetadataKeyWavveMovieID name:"WavveMovieID"];
@@ -2263,6 +2275,10 @@
     // HEYZO Extended Metadata WRITE
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyHeyzoProductID name:"HeyzoProductID"];
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyHeyzoContentURL name:"HeyzoContentURL"];
+
+    // FC2 PPV Extended Metadata WRITE
+    [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyFC2PPVProductID name:"FC2PPVProductID"];
+    [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyFC2PPVContentURL name:"FC2PPVContentURL"];
     
     // Wavve Extended Metadata WRITE
     [self writeABMetadataWithFileHandle:fileHandle metadataKey:MP42MetadataKeyWavveMovieID name:"WavveMovieID"];

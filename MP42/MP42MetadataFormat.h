@@ -250,6 +250,10 @@ extern NSString *const MP42MetadataKeyTokyoHotContentURL;
 // HEYZO Extended Metadata keys
 extern NSString *const MP42MetadataKeyHeyzoProductID;
 extern NSString *const MP42MetadataKeyHeyzoContentURL;
+
+// FC2 PPV Extended Metadata keys
+extern NSString *const MP42MetadataKeyFC2PPVProductID;
+extern NSString *const MP42MetadataKeyFC2PPVContentURL;
 extern NSString *const MP42MetadataKeyTMDbContentURL;
 extern NSString *const MP42MetadataKeyTMDbShowID;
 
